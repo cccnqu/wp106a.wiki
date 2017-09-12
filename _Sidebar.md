@@ -1,4 +1,5 @@
 * [陳鍾誠](https://github.com/cccnqu/ccc/wiki/)
+* [修課須知](https://github.com/cccnqu/ccc/wiki/courseKnowhow.md)
 * [課程地圖](https://github.com/cccnqu/ccc/wiki/course.md)
 * [程式區](../)
 * [首頁](./)
