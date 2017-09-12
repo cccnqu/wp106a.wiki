@@ -1,4 +1,6 @@
-# Electron.js 網頁型桌面程式簡介
+# Electron.js 網頁型桌面程式
+
+## 簡介
 
 《視窗程式》和《Web 程式》基本上是兩條走向不同的技術，雖然 web 《瀏覽器》總是建構在視窗程式之上的。
 
@@ -41,3 +43,11 @@ Electron.js 就是這樣一把用來殺雞的牛刀，而且讓你可以用殺�
 
 無法做選擇的人，就只能在門口排迴，而難以進入《視窗程式》的世界了！
 
+## 安裝
+
+1. 先安裝 node.js
+    * https://nodejs.org/en/
+    * 點綠色下載圖示，下載完後啟動，然後一直按下一步即可！
+2. 再安裝 [electron.js](https://electron.atom.io/)
+    * https://github.com/electron/electron
+    * npm install electron --save-dev --save-exact
