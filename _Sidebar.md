@@ -1,3 +1,5 @@
+* [陳鍾誠](https://github.com/cccnqu/ccc/wiki/)
+* [課程地圖](https://github.com/cccnqu/ccc/wiki/course.md)
 * [專案](../)
 * [首頁](./)
 * [簡介](introduction.md)
