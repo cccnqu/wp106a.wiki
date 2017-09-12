@@ -51,3 +51,5 @@ Electron.js 就是這樣一把用來殺雞的牛刀，而且讓你可以用殺�
 2. 再安裝 [electron.js](https://electron.atom.io/)
     * github : https://github.com/electron/electron
     * npm install electron --save-dev --save-exact
+3. 安裝完後試著開始執行下列的範例
+    * https://github.com/cccnqu/wp106a/tree/master/example
