@@ -49,5 +49,5 @@ Electron.js 就是這樣一把用來殺雞的牛刀，而且讓你可以用殺�
     * https://nodejs.org/en/
     * 點綠色下載圖示，下載完後啟動，然後一直按下一步即可！
 2. 再安裝 [electron.js](https://electron.atom.io/)
-    * https://github.com/electron/electron
+    * github : https://github.com/electron/electron
     * npm install electron --save-dev --save-exact
