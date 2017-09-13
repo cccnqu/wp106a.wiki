@@ -46,9 +46,43 @@ Electron.js 就是這樣一把用來殺雞的牛刀，而且讓你可以用殺�
     * 點綠色下載圖示，下載完後啟動，然後一直按下一步即可！
 2. 再安裝 [electron.js](https://electron.atom.io/)
     * github : https://github.com/electron/electron
-    * npm install electron --save-dev --save-exact
+    * npm install -g electron
 3. 安裝完後試著開始執行下列的範例
     * https://github.com/cccnqu/wp106a/tree/master/example
+
+安裝執行範例：
+
+```
+C:\ccc>npm install -g --save-dev electron
+C:\Users\321teacher\AppData\Roaming\npm\electron -> C:\Users\321teacher\AppData\Roaming
+\npm\node_modules\electron\cli.js
+
+> electron@1.7.6 postinstall C:\Users\321teacher\AppData\Roaming\npm\node_modules\elect
+ron
+> node install.js
+
+C:\Users\321teacher\AppData\Roaming\npm
+`-- electron@1.7.6
+  +-- @types/node@7.0.43
+  +-- electron-download@3.3.0
+  | +-- debug@2.6.8
+  | | `-- ms@2.0.0
+...
+C:\ccc>git clone https://github.com/cccnqu/wp106a.git
+Cloning into 'wp106a'...
+remote: Counting objects: 549, done.
+remote: Compressing objects: 100% (450/450), done.
+Rremote: Total 549 (delta 73), reused 549 (delta 73), pack-reused 0
+Receiving objects:  91% (500/549), 1.96 MiB | 1.01 MiB/s
+Receiving objects: 100% (549/549), 2.75 MiB | 1.37 MiB/s, done.
+Resolving deltas: 100% (73/73), done.
+
+C:\ccc>cd wp106a
+C:\ccc\wp106a>cd example
+
+C:\ccc\wp106a\example>electron 01-hello/a
+
+```
 
 ## 結語
 
