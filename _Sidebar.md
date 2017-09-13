@@ -6,3 +6,4 @@
 * [簡介](introduction.md)
 * [歷史](history.md)
 * [架構](architecture.md)
+* [隨堂練習](exercise.md)
