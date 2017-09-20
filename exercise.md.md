@@ -2,8 +2,8 @@
 
 出題日期      | 詳細內容
 -------------|-----------------
-20170903     | 請 Fork 此專案，你的成績將與此 fork 內容息息相關！
-20170903     | [HelloWorld修改](helloWorldLink.md)
+20170913     | 請 Fork 此專案，你的成績將與此 fork 內容息息相關！
+20170920     | [HelloWorld修改](helloWorldLink.md)
 
 ## git 指令
 
