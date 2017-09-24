@@ -6,6 +6,8 @@
 * [Electron 簡介](introduction.md)
     * [歷史](history.md)
     * [架構](architecture.md)
+    * [範例](https://github.com/cccnqu/wp106a/tree/master/example)
+    * [測試](test.md)
 * [Cordova 簡介](cordova.md)
     * [歷史](cordovaHistory.md)
     * [架構](cordovaArchitecture.md)
