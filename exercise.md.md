@@ -4,6 +4,7 @@
 -------------|-----------------
 20170913     | 請 Fork 此專案，你的成績將與此 fork 內容息息相關！
 20170920     | [HelloWorld修改](helloWorldLink.md)
+20170927     | [行事曆：時間到了就提醒](timerSchedule.md)
 
 ## git 指令
 
