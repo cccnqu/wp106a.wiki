@@ -6,6 +6,7 @@
   * 官方推薦，成熟 (比 electron-mocha 成熟很多)
   * https://github.com/electron/spectron
 * https://github.com/twolfson/karma-electron
+* https://macacajs.com/zh/
 
 
 ## 影片
