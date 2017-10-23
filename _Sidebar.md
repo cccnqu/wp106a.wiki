@@ -7,6 +7,7 @@
     * [歷史](history.md)
     * [架構](architecture.md)
     * [範例](https://github.com/cccnqu/wp106a/tree/master/example)
+    * [除錯](debug.md)
     * [測試](test.md)
 * [Cordova 簡介](cordova.md)
     * [歷史](cordovaHistory.md)
