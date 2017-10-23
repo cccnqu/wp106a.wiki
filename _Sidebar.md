@@ -9,6 +9,7 @@
     * [範例](https://github.com/cccnqu/wp106a/tree/master/example)
     * [除錯](debug.md)
     * [測試](test.md)
+    * [發布](publish.md)
 * [Cordova 簡介](cordova.md)
     * [歷史](cordovaHistory.md)
     * [架構](cordovaArchitecture.md)
