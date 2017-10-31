@@ -2,6 +2,14 @@
 
 ## 經驗教訓
 
+以下 diff 比較下 mdeditor 的兩個版本，前一版用 fileHistoryMenu = new Menu() ，後一版用 html select，
+
+* https://github.com/cccnqu/wp106a/commit/e58fea0ef9332c59fe2639c0efe2a1bec5367aed#diff-c9fa1dca5b693de06a574229518c9636
+
+前一版比較漂亮順暢，但是卻會出錯，因為 Menu 屬於 Main Process ，從 renderer 呼叫後又回呼到 renderer 本身，這是行不通的！
+
+以下是錯誤之所在
+
 在 renderer 網頁中引入 editor.js 時，下列程式會造成錯誤：
 
 ```js
