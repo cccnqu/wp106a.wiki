@@ -1,5 +1,39 @@
 # 深入 electron.js 
 
+## 經驗教訓
+
+在 renderer 網頁中引入 editor.js 時，下列程式會造成錯誤：
+
+```js
+  fileHistoryMenu = new Menu()
+  window.addEventListener('contextmenu', (e) => {
+    e.preventDefault()
+    // fileHistoryMenu.popup(remote.getCurrentWindow())
+    remote.app.fileHistoryMenu.popup(remote.getCurrentWindow())
+  }, false)
+
+// ...
+    remote.app.fileHistoryMenu.append(
+      new MenuItem(
+        {
+          label: fileName,
+          click () {
+            loadFile(fileName)
+            E.viewHtml()
+          }
+        }
+      )
+    )
+```
+
+這是因為 Menu 是 Main Process 的元件，在 renderer 中使用 remote.app.fileHistoryMenu.append 之後又回呼 renderer，就會產生錯誤！
+
+因為無法從 main (remote) 呼叫 renderer 而導致失敗！
+
+因為 fileHistoryMenu 是 new Menu() 建立的，屬於 main (remote) process .
+
+## 重要觀念
+
 * [Deep dive into Electron’s main and renderer processes](https://medium.com/@ccnokes/deep-dive-into-electrons-main-and-renderer-processes-7a9599d5c9e2)
 
 > The basic rule is: if a module is GUI or low-level system related, then it should be only available in the main process. 
