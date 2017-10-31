@@ -19,3 +19,12 @@
 > In order to use them from the renderer process, the ipc module is necessary to send inter-process messages to the main process. 
 
 > With the remote module, you can invoke methods of the main process object without explicitly sending inter-process messages
+
+## Lifetime of Remote Objects
+
+> Electron makes sure that as long as the remote object in the renderer process lives (in other words, has not been garbage collected), the corresponding object in the main process will not be released. When the remote object has been garbage collected, the corresponding object in the main process will be dereferenced.
+
+
+## Passing callbacks to the main process
+
+> Code in the main process can accept callbacks from the renderer - for instance the remote module - but you should be extremely careful when using this feature.
