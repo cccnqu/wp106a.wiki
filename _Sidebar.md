@@ -13,6 +13,7 @@
 * [Cordova 簡介](cordova.md)
     * [歷史](cordovaHistory.md)
     * [架構](cordovaArchitecture.md)
+    * [範例](cordovaSample.md)
 * 附錄
     * [隨堂練習](exercise.md)
     * [投影片](slide.md)
