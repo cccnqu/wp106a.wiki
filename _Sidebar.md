@@ -11,6 +11,7 @@
     * [測試](test.md)
     * [深入](deep.md)
     * [發布](publish.md)
+    * [套件](package.md)
 * [Cordova 簡介](cordova.md)
     * [歷史](cordovaHistory.md)
     * [架構](cordovaArchitecture.md)
