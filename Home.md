@@ -12,5 +12,6 @@
 * 簡介 : https://github.com/electron/electron-quick-start
 * 文件 : https://electron.atom.io/docs/
 * 社群 : https://electron.atom.io/community
+* 範例 : https://github.com/sindresorhus/awesome-electron
 
 
