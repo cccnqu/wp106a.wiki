@@ -13,7 +13,7 @@
 * 文件 : https://electron.atom.io/docs/
 * 社群 : https://electron.atom.io/community
 * 範例 : 
-  * http://electron.rocks/ (讚!)
+  * http://electron.rocks/
   * https://github.com/sindresorhus/awesome-electron
   * https://blog.dcpos.ch/how-to-make-your-electron-app-sexy
 
