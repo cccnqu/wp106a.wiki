@@ -16,6 +16,7 @@
 * 附錄
     * [隨堂練習](exercise.md)
     * [投影片](slide.md)
+    * [JavaScript](javascript.md)
 
 <!--
 * [Cordova 簡介](cordova.md)
