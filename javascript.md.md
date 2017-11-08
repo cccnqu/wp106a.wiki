@@ -7,6 +7,7 @@
   * http://www.ruanyifeng.com/blog/2016/01/babel.html
 * https://gulpjs.com/
   * 建置套件
+  * 中文版 -- http://www.gulpjs.com.cn/
 * react.js, vue.js, angular.js
   * 前端框架 (很複雜要模塊化時使用)
 * firebase (Google), EC2 (amazon)
